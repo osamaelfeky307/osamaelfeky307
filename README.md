@@ -65,8 +65,6 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=osamaelfeky307&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=osamaelfeky307&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="Contribution graph" width="95%" />
 </div>
 
 <p align="center">
