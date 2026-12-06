@@ -26,20 +26,7 @@
 
 <br clear="right"/>
 
-## 🛠️ Featured Projects
-
-<table>
-  <tr>
-    <td valign="top">
-      <h3>⚙️ <a href="https://github.com/osamaelfeky307/ProjectManagementAutomation">Project Management Automation</a></h3>
-      <p>Desktop app that automates WhatsApp communication, scheduling and conflict detection across training centers, instructors and coordinators.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/CustomTkinter-6E40C9?style=flat-square" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-      <p><a href="https://github.com/osamaelfeky307/ProjectManagementAutomation">📂 Source code</a></p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">➡️ More work, case studies and my CV on <a href="https://osamaothman.vercel.app"><b>my portfolio</b></a>.</p>
+<p align="center">🛠️ Projects, case studies and my CV on <a href="https://osamaothman.vercel.app"><b>my portfolio</b></a>.</p>
 
 ## 📈 GitHub Activity
 
