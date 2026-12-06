@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://portfolio-osos7.vercel.app">
+  <a href="https://osamaothman.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&height=45&lines=Osama+Elfeky+%E2%80%94+Software+Engineer;Full-Stack+Web+%E2%80%A2+Python+Automation+%E2%80%A2+AI;Medical+Informatics+%26+HealthTech+Builder" alt="Typing SVG" />
   </a>
 
   <p>
-    <a href="https://portfolio-osos7.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://osamaothman.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/osama-elfeky-952ab7202/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:osamaelfeky@ieee.org"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <img src="https://komarev.com/ghpvc/?username=osamaelfeky307&style=for-the-badge&color=38BDF8&label=Profile+Views" alt="Profile views" />
@@ -39,7 +39,7 @@
   </tr>
 </table>
 
-<p align="center">➡️ More work, case studies and my CV on <a href="https://portfolio-osos7.vercel.app"><b>my portfolio</b></a>.</p>
+<p align="center">➡️ More work, case studies and my CV on <a href="https://osamaothman.vercel.app"><b>my portfolio</b></a>.</p>
 
 ## 📈 GitHub Activity
 
