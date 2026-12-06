@@ -38,7 +38,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>🩺 <a href="https://medical-tracker-kappa.vercel.app">Medical Specialty Tracker</a></h3>
-      <p>Web app for tracking medical specialties and training progress, built for healthcare learners.</p>
+      <p>Real-time tracker for medical specialty matching and seat allocation, helping graduates follow available seats live.</p>
       <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
       <p><a href="https://medical-tracker-kappa.vercel.app">🔗 Live demo</a></p>
     </td>
