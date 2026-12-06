@@ -30,13 +30,7 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌿 <a href="https://ecomind-trips.vercel.app">EcoMind Trips</a></h3>
-      <p>Bilingual (EN ⇄ AR, full RTL) landing platform for a sustainable, nature-based youth experiences venture.</p>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
-      <p><a href="https://ecomind-trips.vercel.app">🔗 Live demo</a></p>
-    </td>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3>⚙️ <a href="https://github.com/osamaelfeky307/ProjectManagementAutomation">Project Management Automation</a></h3>
       <p>Desktop app that automates WhatsApp communication, scheduling and conflict detection across training centers, instructors and coordinators.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/CustomTkinter-6E40C9?style=flat-square" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
